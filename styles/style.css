@@ -1,0 +1,355 @@
+@import url(./fonts.css);
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: Inter, Rubik, sans-serif;
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    height: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+.header {
+    background: #3E8989;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__nav-logo {
+    margin: 38px;
+}
+
+.header__nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+.header__nav-list_item-link {
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    display: inline-block;
+    color: #fff;
+    transition: 0.3s;
+    background: transparent;
+}
+
+.header__nav-list_item-link:hover .rectangle {
+    background: #fff;
+}
+
+.rectangle {
+    width: 103%;
+    height: 3px;
+    display: inline-block;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.header__nav-form_block {
+    height: 35px;
+    width: 100%;
+    max-width: 290px;
+    display: flex;
+    flex-direction: row;
+}
+
+.header__nav-form_input {
+    height: 35px;
+    width: 100%;
+    max-width: 214px;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    color: #898989;
+    padding-left: 20px;
+}
+
+.header__nav-form_input-btn {
+    height: 35px;
+    width: 100%;
+    max-width: 74px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    background: #295E5E;
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #fff;
+    text-align: center;
+}
+
+.banner {
+    background: url(../img/pic.png) no-repeat top center/cover;
+    height: 800px;
+    margin-bottom: 80px;
+}
+
+.banner__title {
+    color: #fff;
+    font-family: Rubik;
+    font-weight: 600;
+    font-size: 80px;
+    line-height: 100%;
+}
+
+.banner__slogan {
+    color: #fff;
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 100%;
+}
+
+.banner__wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.banner__form {
+    margin: 30px 0 0;
+}
+
+.banner__form-input {
+    background: #B4436C;
+    width: 200px;
+    height: 50px;
+    border-radius: 30px;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    color: #fff;
+    text-align: center;
+}
+
+.banner__form-input:hover {
+    background: #fff;
+    color: #B4436C;
+}
+
+.about {
+    margin-bottom: 98px;
+}
+
+.about__heading {
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    color: #3E8989;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.main-about {
+    display: flex;
+    gap: 20px;
+}
+
+.about__desc {
+    padding: 10px 0 0;
+}
+
+.about__text {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.about__text2 {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    color: #000000;
+}
+
+.catalog__heading {
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    text-align: center;
+    color: #3E8989;
+    margin-bottom: 54px;
+}
+
+.catalog__main-list {
+    display: flex;
+    gap: 20px;
+}
+
+.catalog__main-list_item-link {
+    transition: 0.3s;
+}
+
+.catalog__main-list_item-link:hover .catalog__main-list_item-link_text {
+    color: #B4436C;
+}
+
+.catalog__main-list_item-link_text {
+    transition: 0.3;
+    text-align: center;
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    color: #000000;
+}
+
+.catalog__main-list_item-link_img {
+    max-height: 300px;
+    height: 100%;
+    background: #EFEFEF;
+    display: flex;
+    align-items: center;
+    padding: 0 32px;
+}
+
+.catalog__main-list_item-link_img2 {
+    max-height: 300px;
+    height: 100%;
+    background: #EFEFEF;
+    display: flex;
+    align-items: center;
+    padding: 0 22px;
+}
+
+.catalog__main-list_item-link_img3 {
+    max-height: 300px;
+    height: 100%;
+    background: #EFEFEF;
+    display: flex;
+    align-items: center;
+    padding: 0 2px;
+}
+
+.catalog__main-list_item-link_img4 {
+    max-height: 300px;
+    height: 100%;
+    background: #EFEFEF;
+    display: flex;
+    align-items: center;
+}
+
+.catalog__main-list_item-link_text {
+    margin-top: 30px;
+}
+
+.contacts {
+    margin: 100px 0 104px;
+}
+
+.contacts__heading {
+    font-family: Inter;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    color: #3E8989;
+    margin-bottom: 50px;
+}
+
+.contacts__desc {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.contacts__text {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    color: #000;
+}
+
+.contacts__link {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.contacts__link2 {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+
+.contacts__links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.footer {
+    background: #3E8989;
+    padding: 40px 0 15px;
+}
+
+.footer__nav {
+    display: flex;
+    justify-content: center;
+    align-content: flex-start;
+}
+
+.footer__nav-list {
+    display: flex;
+    gap: 30px;
+}
+
+.footer__nav-list_item-link {
+    font-family: Rubik;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #fff;
+}
+
+.contacts__text {
+    width: 100%;
+    max-width: 555px;
+}
+
+.footer__rights {
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #FFFFFF;
+    text-align: center;
+    margin-top: 60px;
+}
